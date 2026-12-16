@@ -7,7 +7,6 @@ export const wedding = {
   bride: { name: 'Bhumi', parents: ['Mr. Raju Jain', 'Mrs. Lata Jain'], relation: 'Daughter of' },
   family: 'Shravan Family',
   tagline: 'Two Hearts, One Beautiful Journey',
-  subTagline: 'Are Getting Married',
   dateRange: '20 December 2026',
   // Countdown target: Reception, 12:00 PM India Standard Time
   countdownTarget: '2026-12-20T12:00:00+05:30',
